@@ -1,0 +1,112 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - link [ref=e8] [cursor=pointer]:
+            - /url: https://mail.google.com/mail/&ogbl
+            - text: Gmail
+          - link [ref=e10] [cursor=pointer]:
+            - /url: https://www.google.com/imghp?hl=tr&ogbl
+            - text: Görseller
+        - button [ref=e13] [cursor=pointer]:
+          - img [ref=e14]
+        - link [ref=e18] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?hl=tr&passive=true&continue=https://www.google.com/&ec=futura_exp_og_so_72776762_e
+          - text: Oturum açın
+    - img [ref=e21]
+    - search [ref=e29]:
+      - generic [ref=e31]:
+        - generic [ref=e33]:
+          - img [ref=e37]
+          - combobox [ref=e40]
+          - generic [ref=e42]:
+            - button [ref=e43] [cursor=pointer]:
+              - img [ref=e45]
+            - button [ref=e47] [cursor=pointer]:
+              - img [ref=e48]
+            - button [ref=e50] [cursor=pointer]:
+              - img [ref=e51]
+        - generic [ref=e54]:
+          - button [ref=e55] [cursor=pointer]: Google'da Ara
+          - button [ref=e56] [cursor=pointer]: Kendimi Şanslı Hissediyorum
+    - generic [ref=e59]:
+      - text: "Google'ı kullanabileceğiniz diğer diller:"
+      - link [ref=e60] [cursor=pointer]:
+        - /url: https://www.google.com/setprefs?sig=0__fkimqjV757S8P9qrm7mDfb7EQg%3D&hl=fr&source=homepage&sa=X&ved=0ahUKEwieruuE-PWUAxU2RaQEHdKnHVUQ2ZgBCBQ
+        - text: Français
+    - contentinfo [ref=e62]:
+      - generic [ref=e63]: Fransa
+      - generic [ref=e64]:
+        - generic [ref=e65]:
+          - link [ref=e66] [cursor=pointer]:
+            - /url: https://about.google/?utm_source=google-FR&utm_medium=referral&utm_campaign=hp-footer&fg=1
+            - text: Hakkında
+          - link [ref=e67] [cursor=pointer]:
+            - /url: https://www.google.com/intl/tr_fr/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1
+            - text: Reklam
+          - link [ref=e68] [cursor=pointer]:
+            - /url: https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1
+            - text: İşletme
+          - link [ref=e69] [cursor=pointer]:
+            - /url: https://google.com/search/howsearchworks/?fg=1
+            - text: Arama nasıl çalışır?
+        - generic [ref=e70]:
+          - link [ref=e71] [cursor=pointer]:
+            - /url: https://support.google.com/legal/answer/3110420?hl=tr-FR&fg=1
+            - text: Uygunsuz içeriği bildir
+          - link [ref=e72] [cursor=pointer]:
+            - /url: https://support.google.com/websearch?p=fr_consumer_info&hl=tr-FR&fg=1
+            - text: Tüketici bilgileri
+          - link [ref=e73] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=tr-FR&fg=1
+            - text: Gizlilik
+          - link [ref=e74] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=tr-FR&fg=1
+            - text: Şartlar
+          - button [ref=e78] [cursor=pointer]:
+            - generic [ref=e79]: Ayarlar
+  - generic:
+    - dialog "Google Arama'ya devam etmeden önce":
+      - generic [ref=e86]:
+        - generic [ref=e88]:
+          - img "Google" [ref=e89]
+          - generic [ref=e90]:
+            - 'button "Dil: ‪Türkçe‬" [active] [ref=e92] [cursor=pointer]':
+              - generic [ref=e93]:
+                - img
+                - generic [ref=e94]: tr
+            - link "Oturum açın" [ref=e95] [cursor=pointer]
+        - generic [ref=e96]:
+          - heading "Google'a devam etmeden önce" [level=1] [ref=e97]
+          - generic [ref=e98]:
+            - generic [ref=e99]:
+              - link "Çerezleri" [ref=e100] [cursor=pointer]:
+                - /url: https://policies.google.com/technologies/cookies?utm_source=ucbs&hl=tr-FR
+              - text: "ve verileri şu amaçlarla kullanırız:"
+              - list [ref=e101]:
+                - listitem [ref=e102]: Google hizmetlerini sunmak ve sürdürmek
+                - listitem [ref=e103]: Kesintileri takip edip spam, sahtekarlık ve kötüye kullanıma karşı koruma sağlamak
+                - listitem [ref=e104]: Hizmetlerimizin nasıl kullanıldığını anlayıp hizmet kalitemizi iyileştirmek için kullanıcı etkileşimini ve site istatistiklerini ölçmek
+            - generic [ref=e105]:
+              - text: "\"Tümünü kabul et\" seçeneğini belirlerseniz çerezleri ve verileri şu amaçlar için de kullanırız:"
+              - list [ref=e106]:
+                - listitem [ref=e107]: Yeni hizmetler geliştirmek ve bunları iyileştirmek
+                - listitem [ref=e108]: Reklam sunmak ve reklamların verimliliğini ölçmek
+                - listitem [ref=e109]: Ayarlarınıza bağlı olarak kişiselleştirilmiş içerik göstermek
+                - listitem [ref=e110]: Ayarlarınıza bağlı olarak kişiselleştirilmiş reklam göstermek
+              - generic [ref=e111]: "\"Tümünü reddet\" seçeneğini belirlerseniz çerezleri bu ek amaçlar için kullanmayız."
+            - generic [ref=e112]: Kişiselleştirilmemiş içerikler o an için görüntülemekte olduğunuz içerik, mevcut arama oturumunuzdaki etkinliğiniz ve konumunuz gibi bilgilerden etkilenir. Kişiselleştirilmemiş reklamlar o an için görüntülemekte olduğunuz içerikten ve genel konumunuzdan etkilenir. Kişiselleştirilmiş içerik ve reklamlar ayrıca bu tarayıcıda önceki Google aramaları gibi geçmiş etkinliklerinize dayanarak oluşturulan daha alakalı sonuçlar, öneriler ve size uygun reklamlar içerebilir. İlgili durumlarda kullanıcı deneyimini yaşa uygun olacak şekilde uyarlamak amacıyla da çerez ve verilerden yararlanırız.
+            - generic [ref=e113]: Gizlilik ayarlarınızı yönetmeyle ilgili ayrıntılar da dahil olmak üzere daha fazla bilgi edinmek için "Daha fazla seçenek" seçeneğini belirleyin. Ayrıca istediğiniz zaman g.co/privacytools adresini ziyaret edebilirsiniz.
+        - generic [ref=e114]:
+          - generic [ref=e115]:
+            - button "Tümünü reddet" [ref=e116] [cursor=pointer]
+            - button "Tümünü kabul et" [ref=e117] [cursor=pointer]
+          - link "Kişiselleştirme ayarları ve çerezler için diğer seçenekler" [ref=e119] [cursor=pointer]:
+            - generic "Kişiselleştirme ayarları ve çerezler için diğer seçenekler" [ref=e120]: Daha fazla seçenek
+        - generic [ref=e121]:
+          - link "Gizlilik" [ref=e122] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=tr-FR&fg=1&utm_source=ucbs
+          - generic [ref=e123]: ·
+          - link "Şartlar" [ref=e124] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=tr-FR&fg=1&utm_source=ucbs
